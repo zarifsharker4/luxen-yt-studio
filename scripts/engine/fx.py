@@ -128,6 +128,15 @@ def speed_lines(img, cx, cy, a, k=1.0, seed=0):
         d.polygon([(cx + c * r0 + nx, cy + s_ * r0 + ny), (cx + c * r1, cy + s_ * r1), (cx + c * r0 - nx, cy + s_ * r0 - ny)], fill=c0)
     comp(img, lay, 0, 0)
 
+def rain(img, t, k=1.0, strength=1.0, n=110):
+    """Rain streaks over the frame (t = video time so the drops keep falling)."""
+    W, H = img.size; lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    rng = np.random.default_rng(5)
+    for i in range(int(n * strength)):
+        x0 = rng.uniform(-0.15, 1.15) * W; sp = rng.uniform(2.0, 3.2); ph = rng.uniform(0, 1); ln = rng.uniform(26, 64) * k; al = int(150 * rng.uniform(0.55, 1.0))
+        y = ((ph + t * sp) % 1.15 - 0.1) * H; x = x0 - 0.22 * y
+        d.line([(x, y), (x - 0.09 * ln, y + ln)], fill=(190, 214, 255, al), width=max(1, int(2.6 * k)))
+    img.alpha_composite(lay)
 YEL = (255, 214, 64)
 def captions(img, t, caps, hot, k=1.0, y_frac=0.69, end=1e9):
     """caps: list of (t0, [words]); shows the latest chunk with a little pop, key words in yellow."""
