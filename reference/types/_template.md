@@ -4,7 +4,7 @@ What it is: <one sentence>
 
 Hook style: <how the first line is written>
 
-Beats: <story shape>
+Beats: ...
 
 Look (cast / sets / light / camera / music): <...>
 
