@@ -2,9 +2,6 @@ name: sync-skill-tree
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - ".github/workflows/sync-skill-tree.yml"
 
 permissions:
   contents: write
@@ -14,22 +11,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Fetch the newest bundle
-        run: |
-          curl -fsSL https://raw.githubusercontent.com/zarifsharker4/luxen-yt-engine/main/skill_bundle.b64 -o skill_bundle.b64
-
-      - name: Unpack the skill tree into the repo root
+      - name: Unpack the local bundle into the repo root
         run: |
           base64 -d skill_bundle.b64 > bundle.xz
           tar xf bundle.xz
-          rm -f bundle.xz
-          rm -rf scripts/__pycache__
-
+          rm -f bundle.xz overlay.b64
+          rm -rf overlay scripts/__pycache__ scripts/engine/__pycache__
       - name: Commit the tree
         run: |
           git config user.name "luxen-bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A
-          git commit -m "sync skill tree from bundle" || echo "nothing to commit"
+          git commit -m "sync skill tree from local bundle" || echo "nothing to commit"
           git push
