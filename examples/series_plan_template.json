@@ -1,1 +1,33 @@
-PLACEHOLDER
+{
+  "series_title": "<series name>",
+  "video_type": "roblox",
+  "episodes_total": 12,
+  "target_seconds": 120,
+  "premise": "In this world, <one rule of nature or society>.",
+  "arc": "<2-3 sentences: how the world changes from episode 1 to episode 12>",
+  "characters": {
+    "lux": "Lux (full name Luxen) - the hero. Messy black hair, open black jacket with red zips, broken chest plate 'LUX'.",
+    "nomen": "The villain. Pale violet skin, dark hoodie, long black hair.",
+    "aurora": "Lux's best friend. Long golden hair, pink shirt."
+  },
+  "continuity": {
+    "powers": {"lux": "<what Lux can do now>", "nomen": "<what Nomen can do now>"},
+    "who_knows": {"lux": ["<what Lux knows>"], "nomen": ["<what Nomen knows>"], "town": ["<what the town knows>"]},
+    "objects": {"lux_plate": "<state of the plate>", "stolen_plates": "<how many / whose>"},
+    "rules_so_far": ["<rule line 1>"]
+  },
+  "episodes": [
+    {"n": 1, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 2, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 3, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 4, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 5, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 6, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 7, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 8, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 9, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 10, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 11, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."},
+    {"n": 12, "title": "...", "hook": "In this world, ...", "twist": "Twist: ...", "new_in_this_episode": "...", "ends_with": "..."}
+  ]
+}
