@@ -39,6 +39,14 @@ ALIASES = {   # friendly name -> (edge voice, rate, pitch)
     'emma': ('en-US-EmmaNeural', '+18%', '+0Hz'),
     'roger_bright': ('en-US-RogerNeural', '+22%', '+4Hz'),
     'guy_deep': ('en-US-GuyNeural', '+20%', '-4Hz'),
+    # character voices: a different voice + pitch + speed for each speaker (story shots: "voice": "aurora")
+    'aurora': ('en-US-AvaNeural', '+24%', '+8Hz'),       # bright, fast girl
+    'pip': ('en-US-AnaNeural', '+24%', '+5Hz'),          # little kid, very fast
+    'bruno': ('en-US-AndrewNeural', '+15%', '-10Hz'),    # big slow friend
+    'kora': ('en-GB-SoniaNeural', '+19%', '+2Hz'),       # calm British friend
+    'dax': ('en-US-GuyNeural', '+7%', '-14Hz'),          # slow, deep villain
+    'narrator': ('en-US-RogerNeural', '+18%', '+0Hz'),
+    'lux': ('en-US-AndrewNeural', '+24%', '+6Hz'),        # Lux: young, quick hero voice
 }
 COMMON = ['en-US-RogerNeural', 'en-US-GuyNeural', 'en-US-AnaNeural', 'en-US-AndrewNeural', 'en-US-BrianNeural',
           'en-US-EmmaNeural', 'en-US-AriaNeural', 'en-US-AvaNeural', 'en-GB-RyanNeural', 'en-GB-SoniaNeural', 'en-AU-WilliamNeural']
@@ -136,69 +144,20 @@ def _match_words(script_words, heard, line_dur=0.0):
         for k, L in enumerate(seg):
             d = max(0.0, b - a) * L / tot; times[i + k] = [c, c + d]; c += d
         i = j
-    return times
-
-
-async def run(a):
-    import edge_tts
-    if a.list_voices:
-        if a.all:
-            vs = await edge_tts.list_voices()
-            for v in sorted(vs, key=lambda v: v['ShortName']):
-                if v['ShortName'].startswith('en-'): print(v['ShortName'], '|', v.get('Gender', ''), '|', ', '.join(t for t in (v.get('VoiceTag') or {}).get('VoicePersonalities', [])))
-        else:
-            for v in COMMON: print(v)
-            print('\nAliases:', ', '.join(f'{k} -> {v[0]}' for k, v in ALIASES.items()))
-            print('Saved custom voices:', ', '.join(load_saved().keys()) or '(none)')
-        return
-    if a.save_voice:
-        name, voice = a.save_voice
-        saved = load_saved(); saved[name] = {'voice': voice, 'rate': _sapi_rate(a.rate), 'pitch': _sapi_pitch(a.pitch)}
-        json.dump(saved, open(VOICES_FILE, 'w', encoding='utf-8'), indent=1)
-        print(f'saved custom voice "{name}" -> {voice} {saved[name]["rate"]} {saved[name]["pitch"]} ({VOICES_FILE})')
-        return
-    if not a.story: raise SystemExit('give the story.json path (or --list-voices / --save-voice)')
-    spec, lines = shots_text(a.story)
-    if not lines: raise SystemExit('this story has no shots with "say" text')
-    vname, vrate, vpitch = resolve_voice(a.voice or spec.get('voice_name') or DEFAULT_VOICE)
-    rate = _sapi_rate(a.rate if a.rate is not None else vrate); pitch = _sapi_pitch(a.pitch if a.pitch is not None else vpitch)
-    if vname.endswith('AnaNeural') and a.rate is None: rate = '+16%'
-    print(f'voice: {vname}  rate {rate}  pitch {pitch}  ({len(lines)} lines)', flush=True)
-
-    from common import ffmpeg as ffmpeg_fn
-    sr = 44100; gap = float(a.gap); chunks = []; timing = []; t = 0.0; fails = 0
-    for i, text in enumerate(lines):
-        if not text:
-            timing.append({'text': '', 'start': round(t, 3), 'end': round(t, 3), 'words': []}); continue
-        # spoken form: strip *asterisks* and caption marks; keep punctuation for natural pauses
-        spoken = re.sub(r'\*', '', text)
-        spoken = re.sub(r'\b(LUXEN|LUX)\b', lambda m: 'Luxen' if m.group(1) == 'LUXEN' else 'Lux', spoken)   # say "Lux", never "L-U-X"
-        mp3, heard = None, []
-        for attempt in range(3):
-            try:
-                mp3, heard = await synth_line(edge_tts, spoken, vname, rate, pitch); break
-            except Exception as e:
-                err = e; await asyncio.sleep(0.8 + attempt * 0.8)
-        if mp3 is None:
-            fails += 1; print(f'  line {i + 1} FAILED: {err}'); raise SystemExit(f'edge-tts failed on line {i + 1}: {err}\nCheck internet access, then run the same command again.')
-        x, sr_d = _decode_mp3(mp3, ffmpeg_fn); x, off = _trim(x, sr_d)
-        dur = len(x) / sr
-        # Edge offsets start at the beginning of the stream; shift by the trimmed silence
-        heard2 = [(w, max(0.0, s - off), max(0.0, e - off)) for w, s, e in heard]
-        if not heard2 and len(text.split()) > 1:
-            print(f'  WARNING line {i + 1}: Edge gave no word timings (edge-tts too old?), word times are estimated evenly', flush=True)
-        sw = text.split(); tw = _match_words(sw, heard2, dur)
-        # keep word times inside the line
-        tw = [[min(max(0.0, s), dur), min(max(s, e), dur)] for s, e in tw]
-        for j in range(1, len(tw)): tw[j][0] = max(tw[j][0], tw[j - 1][0] + 0.02); tw[j][1] = max(tw[j][1], tw[j][0] + 0.05)
-        timing.append({'text': text, 'start': round(t, 3), 'end': round(t + dur, 3),
-                       'words': [[w, round(t + s, 3), round(t + e, 3)] for w, (s, e) in zip(sw, tw)]})
-        # small natural pause: slightly longer after . ! ?
-        chunks.append(x.astype(np.float32)); t += dur
-        if i < len(lines) - 1:
-            g = gap + (0.08 if spoken.rstrip().endswith(('.', '!', '?')) else 0.0)
-            chunks.append(np.zeros(int(g * sr), dtype=np.float32)); t += g
-        print(f'  line {i + 1}/{len(lines)}  {dur:4.2f}s  {text[:56]}', flush=True)
+    if not heard and len(script_words) > 1:
+        print(f'  WARNING line {i + 1}: Edge gave no word timings (edge-tts too old?), word times are estimated evenly', flush=True)
+        sw = script_words; tw = _match_words(sw, heard2, dur)
+    # keep word times inside the line
+    tw = [[min(max(0.0, s), dur), min(max(s, e), dur)] for s, e in tw]
+    for j in range(1, len(tw)): tw[j][0] = max(tw[j][0], tw[j - 1][0] + 0.02); tw[j][1] = max(tw[j][1], tw[j][0] + 0.05)
+    timing.append({'text': text, 'start': round(t, 3), 'end': round(t + dur, 3),
+                   'words': [[w, round(t + s, 3), round(t + e, 3)] for w, (s, e) in zip(sw, tw)]})
+    # small natural pause: slightly longer after . ! ?
+    chunks.append(x.astype(np.float32)); t += dur
+    if i < len(lines) - 1:
+        g = gap + (0.08 if spoken.rstrip().endswith(('.', '!', '?')) else 0.0)
+        chunks.append(np.zeros(int(g * sr), dtype=np.float32)); t += g
+    print(f'  line {i + 1}/{len(lines)}  {dur:4.2f}s  {text[:56]}', flush=True)
     audio = np.concatenate(chunks) if chunks else np.zeros(sr, dtype=np.float32)
     audio = audio / max(1e-6, np.abs(audio).max()) * 0.89
     out_dir = a.out or os.path.dirname(os.path.abspath(a.story)); os.makedirs(out_dir, exist_ok=True)
@@ -221,6 +180,7 @@ def main():
     ap = argparse.ArgumentParser(description='Free narration voice + word timings for blocky-town-shorts')
     ap.add_argument('story', nargs='?', help='path to story.json')
     ap.add_argument('--voice', default=None, help=f'alias ({", ".join(sorted(ALIASES))}), saved custom name, or Edge voice name. Default: story voice_name or {DEFAULT_VOICE}')
+    ap.add_argument('--rate', default=None, help='speaking rate, e.g. +18%% (default) or +25%% for faster Shorts')
     ap.add_argument('--rate', default=None, help='speaking rate, e.g. +18%% (default) or +25%% for faster Shorts')
     ap.add_argument('--pitch', default=None, help='pitch shift, e.g. +0Hz, +4Hz, -3Hz')
     ap.add_argument('--gap', type=float, default=0.22, help='pause between lines in seconds (default 0.22)')
