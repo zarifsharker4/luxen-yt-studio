@@ -319,7 +319,7 @@ def decal_round(img, cam, depth, c, R, hx, hy, r, dec, dim=1.0, strips=7):
         x0, y0 = np.floor(sc.min(0)).astype(int) - 1; x1, y1 = np.ceil(sc.max(0)).astype(int) + 1
         if x1 - x0 < 2 or y1 - y0 < 2 or x1 < 0 or y1 < 0 or x0 > W or y0 > H or x1 - x0 > 3 * W: continue
         piece = dec.crop((int(round(k * sw)), 0, int(round((k + 1) * sw)), dec.height))
-        out = piece.transform((x1 - x0, y1 - y0), Image.PERSPECTIVE, _persp(sc - [x0, y0], [(0, 0), (piece.width, 0), (piece.width, piece.height), (0, piece.height)]), Image.BICUBIC)
+        out = piece.transform((x1 - x0, y1 - y0), Image.PERSPECTIVE, _persp(sc - [x0, y0], [(0, 0), (piece.width, 0), (piece.width, piece.height), (0, dec.height)]), Image.BICUBIC)
         a = np.asarray(out, np.float32).copy()
         if depth is not None:
             df = float((mid_ - cam.pos) @ cam.M[2]); m = np.ones((y1 - y0, x1 - x0), np.float32)
