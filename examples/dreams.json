@@ -1,0 +1,40 @@
+{
+ "title": "In this town, everyone dreams out loud",
+ "quality": "standard",
+ "music": "lullaby",
+ "hot_words": ["dreams", "loud", "silent", "asleep", "dream", "heard", "carefully", "happy", "strangers"],
+ "cast": {
+  "man":   {"shirt": [235, 120, 90], "hair": [90, 60, 40], "style": "short"},
+  "walker": {"shirt": [230, 120, 90], "hair": [40, 30, 26], "style": "short"},
+  "walker2": {"shirt": [120, 190, 120], "hair": [200, 150, 70], "style": "long"},
+  "kid":   {"shirt": [90, 170, 240], "hair": [60, 40, 30], "style": "spiky", "scale": 0.9},
+  "girl":  {"shirt": [240, 150, 180], "hair": [120, 70, 40], "style": "long"},
+  "boy":   {"shirt": [120, 180, 230], "hair": [40, 30, 26], "style": "spiky", "scale": 0.9},
+  "mum":   {"shirt": [110, 170, 120], "pants": [70, 70, 90], "hair": [150, 80, 50], "style": "bun"},
+  "dozer": {"shirt": [240, 170, 70], "pants": [60, 60, 80], "hair": [60, 40, 30], "style": "short"},
+  "lady":  {"shirt": [150, 120, 230], "pants": [50, 50, 70], "hair": [230, 220, 200], "style": "bun"}
+ },
+ "shots": [
+  {"say": "In this town, everyone dreams out loud.", "set": "bedroom", "camera": "close",
+   "actors": [{"who": "man", "slot": "bed", "pose": "tucked", "expr": "sleep"}],
+   "bubble": {"actor": "man", "icons": ["cake"], "at": "dreams", "text": "MMM... CAKE!", "text_at": "loud", "rings_at": "loud"}},
+  {"say": "Every night, the entire town goes silent as people fall asleep,", "set": "street", "camera": "street", "lights_off_at": "asleep",
+   "actors": [{"who": "walker", "slot": "walk_near", "pose": "walk", "expr": "smile", "events": [{"at": "silent", "pose": "stand", "gesture": "yawn", "expr": "yawn"}]},
+              {"who": "walker2", "slot": "walk_far", "pose": "walk", "expr": "sleepy", "speed": 1.3}]},
+  {"say": "because whatever you dream is heard by everyone around you.", "set": "apartment", "camera": {"preset": "close", "pull_to": "wide", "pull_at": "heard"}, "waves_at": "heard",
+   "actors": [{"who": "kid", "slot": "room_0_1", "pose": "tucked", "expr": "sleep", "dreamer": true}],
+   "bubble": {"actor": "kid", "icons": ["rocket", "star"], "at": 0.1}},
+  {"say": "People learn to dream carefully.", "set": "bedroom", "camera": "close", "set_options": {"wall": [235, 190, 210], "poster": [150, 200, 250], "blanket": [240, 150, 180]},
+   "actors": [{"who": "girl", "slot": "bed", "pose": "tucked", "expr": "focus"}],
+   "bubble": {"actor": "girl", "icons": ["flower"], "at": 0.1, "grow": "slow"}},
+  {"say": "Parents teach their children to imagine happy things,", "set": "bedroom", "camera": "medium", "set_options": {"wall": [190, 215, 180], "poster": [250, 200, 90], "blanket": [120, 180, 230]},
+   "actors": [{"who": "boy", "slot": "bed", "pose": "tucked", "expr": "smile", "events": [{"at": "happy", "expr": "happy"}]},
+              {"who": "mum", "slot": "bedside", "pose": "stand", "expr": "smile", "look": 0.25, "events": [{"at": 0.1, "gesture": "point_up"}]}],
+   "bubble": {"actor": "boy", "icons": ["rainbow", "sun"], "at": 0.4}},
+  {"say": "and nobody is allowed to sleep near strangers.", "set": "busstop", "camera": "front", "sign": ["NO SLEEPING", "NEAR STRANGERS"],
+   "actors": [{"who": "dozer", "slot": "bench_left", "pose": "sit", "expr": "sleepy", "gesture": "lap",
+               "events": [{"at": "sleep", "doze": true, "expr": "sleep"}, {"at": "strangers", "expr": "shock", "doze": false}]},
+              {"who": "lady", "slot": "bench_right", "pose": "sit", "expr": "worried", "gesture": "lap", "look": 0.2}],
+   "marks": [{"actor": "dozer", "text": "!", "at": "strangers"}]}
+ ]
+}
