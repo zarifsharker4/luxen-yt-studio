@@ -1,44 +1,44 @@
-# LUXEN YT Studio
+# LUXEN YT Studio - blocky-town-shorts engine
 
-Free engine and AI-agent skill for Roblox-style "In this world ..." YouTube Shorts (9:16, 90-180 s).
-Made for the LUXEN YT channel. Lux (Luxen) is the hero of every video.
+Free engine + skill for Roblox-style "In this world ..." story Shorts (LUXEN YT). Python + ffmpeg + edge-tts, no paid tools.
 
-Everything here is free: Python, ffmpeg and edge-tts. No paid API, no key.
-
-## What is in this repo
-
-- `SKILL.md` - the skill text an AI agent reads (Freebuff, Claude, Antigravity, Codex).
-- `reference/` - flow, twists, fights, voice, series mode, Lux look, video types.
-- `examples/` - story files you can copy.
-- `scripts/` - the engine: voicegen, voice check, preview, render, assemble.
-- `skill_bundle.b64` - the packed skill, for upload to an AI app.
-
-## Quick start
+## 1. Download and unpack
+Download the bundle and unpack it into an empty folder:
 
 ```bash
-pip install edge-tts pillow numpy
-apt-get install -y ffmpeg   # only if ffmpeg is missing
-python scripts/setup.py     # must print READY
+curl -LO https://raw.githubusercontent.com/zarifsharker4/luxen-yt-studio/main/skill_bundle.b64
+python3 - <<'EOF'
+import base64, lzma, tarfile, io
+data = lzma.decompress(base64.b64decode(open('skill_bundle.b64').read()))
+tarfile.open(fileobj=io.BytesIO(data)).extractall('.')
+print('unpacked')
+EOF
 ```
 
-Then make a video:
+(You can also use the repo files directly - the tree is the same.)
 
+## 2. Setup
 ```bash
-python scripts/voicegen.py story/story.json
-python scripts/voice_check.py story/story.json
-python scripts/preview.py story/story.json
-python scripts/render.py story/story.json --budget 200
-python scripts/assemble.py
+python scripts/setup.py
 ```
+It installs Pillow, numpy and edge-tts (if missing) and checks ffmpeg. When it prints `READY`, you are set.
 
-The finished file is `story/final.mp4`.
+## 3. Make a video
+1. Write `story/story.json` (see `SKILL.md`, `reference/plan.md`, `examples/fight_showdown.json`).
+2. Voice + word timings: `python scripts/voicegen.py story/story.json`
+3. Check voice: `python scripts/voice_check.py story/story.json`
+4. Preview one frame per shot: `python scripts/preview.py story/story.json` -> `story/render/preview.jpg`
+5. Render in rounds (same command until it says DONE): `python scripts/render.py story/story.json` (add `--quality clean` for a faster 720p render)
+6. Join + soundtrack: `python scripts/assemble.py story/story.json [--quality clean]` -> `story/final.mp4`
 
-## Give the skill to an AI app
+## What is inside
+- `SKILL.md` - the skill guide (modes, length, twist, voice checks, Lux rules)
+- `reference/` - flow, plan, fights, voice, twists, series, types, lessons, lux character, research notes
+- `scripts/` - voicegen, voice_check, preview, render, assemble, setup + `engine/` (3D blocky renderer, sets, faces, fx, audio)
+- `examples/` - sample story plans
 
-Upload `skill_bundle.b64` (or the `SKILL.md` plus `reference/` files) to Claude, Antigravity or Freebuff.
-The skill is a guide: the AI agent does the work.
-
-## Sync the skill tree
-
-The workflow `.github/workflows/sync-skill-tree.yml` unpacks the newest bundle into this repo.
-Run it from the Actions tab after the skill changes.
+## New in this update
+- per-line character voices (`"voice"`, `"rate"`, `"pitch"` per shot)
+- per-line facial expressions (`"who"` + `"expr"`)
+- `city`, `rooftop`, `market` sets with crowds and skyline, rain / frozen rain (`"weather"`, `"freeze"`)
+- new sounds: crowd, step, rain, crack, magic, poof, thunder; `"music": "epic"`; `"quality": "clean"`
