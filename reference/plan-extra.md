@@ -7,7 +7,7 @@ These fields are optional. Old story.json files still work.
   Cameras: `wide, medium, close, two_shot, fight, low, aerial`. Light: `day, sunset, dawn, night` (`rooftop` defaults to night, `city`/`market` to day).
 - `"weather": "rain" | "storm"` - rain streaks. `"freeze": true` - rain hangs still (use it for time-freeze shots).
 - `"who": "lux", "expr": "angry"` - per-line face: the actor named in `who` holds `expr` for the whole shot (until an actor-level event changes it).
-  Expressions: smile, happy, neutral, worried, sad, angry, scream, shock, grin, smug, focus, hurt, sleep, sleepy, whisper.
+  Expressions: smile, happy, neutral, worried, sad, angry, scream, shock, grin, smug, focused, hurt, sleep, sleepy, whisper.
 - `"sfx": [["crack", "cracked"], ["magic", 0.3]]` - play a sound effect at a word (or seconds) in the line.
   Sounds: pop, whoomp, boing, click, bell, sting, hush, whoosh, punch, kick, block, smash, fall, step, crack, poof, magic, thunder, crowd, rain.
 

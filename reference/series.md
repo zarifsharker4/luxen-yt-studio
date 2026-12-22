@@ -47,7 +47,7 @@ Rules for the plan:
 ## Making one episode
 1. Read `series_plan.json` (the episode row + continuity).
 2. Write `story_series/epNN/story.json` with `"series": {"title": "...", "episode": N, "of": 12}`,
-   `"target_seconds": 120`, `"twist": "..."`, the cast and 25-40 shots. Use `examples/fight_showdown.json`
+   `"target_seconds": 120`, `"twist": "Twist: ..."`, the cast and 25-40 shots. Use `examples/fight_showdown.json`
    for the background/plaza shapes and `reference/fights.md` for the fight block.
 3. Generate the voice, run `voice_check.py` (must print PASS), preview, render in rounds, assemble.
 4. After the episode is done, update `continuity` in `series_plan.json` (what changed in this episode).
