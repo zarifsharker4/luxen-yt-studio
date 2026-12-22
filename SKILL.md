@@ -5,10 +5,8 @@ description: Guide for AI agents making Roblox-style "In this world..." YouTube 
 
 # Blocky Town Shorts - LUXEN YT edition (guide for AI agents)
 
-**This skill is a guide, not a generator.** It does not write the video by itself. Any AI agent (Freebuff,
-Claude, Antigravity, Codex) reads it, learns what it can do, and does the work. It gives you: capabilities,
-rules, recommendations, JSON shapes, and the engine scripts. All is free (Python, pip, ffmpeg, Edge voice);
-HTTPS works. No phone, browser or paid API is needed.
+**This skill is a guide, not a generator.** It does not write the video by itself. Any AI agent reads it, learns what it can do, and does the work. It gives you: capabilities,
+rules, recommendations, JSON shapes, and the engine scripts. All is free; no phone, browser or paid API is needed.
 `SKILL` = this folder; `story/` = the working folder.
 
 ## What you can make
@@ -23,8 +21,12 @@ One story = one JSON file `story/story.json`; the engine renders it to `story/fi
   `reference/twists.md`; write `Twist: ...` (one line). Put `"twist": "Twist: ..."` in story.json and
   `Twist: ...` on its own line in the report. It must surprise, come from a clue planted early, and in it
   **Lux wins**.
-- **At least one real fight** per story (`reference/fights.md`).
+- **At least one real fight** per story (`reference/fights.md`); big stories use two fights with real
+  movement, hits, reactions, camera shake, impact frames and sound.
 - **Real background every shot; nameplates on chests only** - no text above a head (`reference/lessons.md`).
+- **Real world in every shot** - at least 3 wide shots of streets, rooftops, market, skyline, crowds, weather.
+  No empty or flat backgrounds.
+- **Voice stays clear** - keep voice above music and sound effects; check the max volume is not clipped.
 - **Voice is the most important part.** Default `en-US-RogerNeural` +18% (young, lively, slightly fast). Run
   the voice check before every render. For length write more words - never slow the voice.
 
@@ -48,19 +50,29 @@ Ask only if the input cannot be used.
    last word vs the audio length. On FAIL: fix the script (more/fewer words), run `voicegen.py` again.
 6. **Pictures, render, finish:** `python SKILL/scripts/preview.py story/story.json` (look at
    `story/render/preview.jpg`); `python SKILL/scripts/render.py story/story.json --budget 200` until it prints
-   `DONE` (120 s ~ 10-14 rounds on 2 cores; `--quality fast` ~3x faster); `python SKILL/scripts/assemble.py story/story.json`.
+   `DONE` (120 s ~ 10 rounds; `--quality clean` 2x faster); `python SKILL/scripts/assemble.py story/story.json`.
 7. **Report in simple English:** `Hook: ...`, `Twist: ...`, the script, the files, the voice check result.
 Optional "ask me questions" mode: only if the user asks - ask 2-4 short questions after the hook.
+
+## Pacing and style (from research: `reference/research-popular.md`)
+- Hook in the first 2 seconds: say the law first ("In this world, ...").
+- Then "You see," and explain how the law works and the penalty.
+- Show 3-6 funny or creepy examples of people living with the law (gag montage, 5-30 s).
+- The twist comes late, about 60-75% of the length; end on a twist or a question.
+- Length 90-180 s, 400-700 spoken words; captions short and fast, about 4 words per second.
+- One narrator, quiet music, sound effects on key words; export at 1080x1920 when needed (`hd`).
+- Per-line face: put `"who": "<id>"` and `"expr": "..."` on a shot so the face matches the line.
+- Per-line voice: put `"voice"`, `"rate"`, `"pitch"` on a shot for a different voice.
 
 ## Setup (once per chat; skip if `SKILL/scripts` exists)
 Inside the `SKILL` folder run:
 ```
-curl -fsSL -o b.b64 https://raw.githubusercontent.com/zarifsharker4/luxen-yt-engine/main/skill_bundle.b64
+curl -fsSL -o b.b64 https://raw.githubusercontent.com/zarifsharker4/luxen-yt-studio/main/skill_bundle.b64
 python3 -c "import base64,lzma,io,tarfile; tarfile.open(fileobj=io.BytesIO(lzma.decompress(base64.b64decode(open('b.b64','rb').read())))).extractall('.')"
 python3 scripts/setup.py    # must print READY
 ```
 The bundle (~85 KB) holds `scripts/`, `reference/`, `examples/`, `SKILL.md`. Repo:
-`github.com/zarifsharker4/luxen-yt-engine` (always current).
+`github.com/zarifsharker4/luxen-yt-studio` (always current). New sets/weather/voices: `reference/plan-extra.md`.
 
 ## Voice (free, no API key)
 Default `roger` = `en-US-RogerNeural` +18% (young, lively, slightly fast). Other choices: `roger_bright`
