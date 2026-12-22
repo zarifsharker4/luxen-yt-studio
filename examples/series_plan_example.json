@@ -1,1 +1,36 @@
-PLACEHOLDER
+{
+  "series_title": "The Broken Plate - 12 episodes",
+  "video_type": "roblox",
+  "episodes_total": 12,
+  "target_seconds": 120,
+  "premise": "In this world, every person's chest nameplate gives them one power.",
+  "arc": "Episode 1-3: Lux learns his cracked plate 'LUX' only gives half a power, and Nomen starts stealing whole plates. Episode 4-8: each episode Nomen takes more, Lux finds a new piece of his real name, and his friends give him their strength. Episode 9-10: Lux loses his plate and nearly gives up. Episode 11-12: in the big fight the missing letters 'EN' find him, he becomes LUXEN, beats Nomen and writes every stolen name back.",
+  "characters": {
+    "lux": "Lux (full name Luxen) - the hero. Cracked chest plate reads 'LUX'. Half of a light power.",
+    "nomen": "The villain. Wears stolen plates under a dark hoodie. Grows stronger with every plate.",
+    "aurora": "Lux's best friend. Her plate 'AURORA' gives a dawn shield.",
+    "ignis": "Hero friend. Plate 'IGNIS' gives fire.",
+    "ventus": "Hero friend. Plate 'VENTUS' gives wind.",
+    "terra": "Hero friend. Plate 'TERRA' gives stone strength."
+  },
+  "continuity": {
+    "powers": {"lux": "half of the light power (cracked plate LUX)", "nomen": "stolen plates: none at the start"},
+    "who_knows": {"lux": ["his plate is cracked"], "nomen": ["Lux's plate is broken"], "town": ["plates give powers"]},
+    "objects": {"lux_plate": "cracked, reads LUX", "stolen_plates": "0"},
+    "rules_so_far": ["In this world, every person's chest nameplate gives them one power."]
+  },
+  "episodes": [
+    {"n": 1, "title": "Half a Name", "hook": "In this world, your chest nameplate gives you one power.", "twist": "Twist: Lux's plate is cracked, so his light only comes out at half strength - and half a light blast is still enough to knock out a shadow.", "new_in_this_episode": "Lux has half a power; Nomen first appears and steals one plate.", "ends_with": "Lux wins the fight; the stolen plate glows in Nomen's hoodie."},
+    {"n": 2, "title": "Nobody Reads Their Own Plate", "hook": "In this world, nobody can read their own nameplate.", "twist": "Twist: the inside of Lux's plate carries a second name, 'LUXEN' - the only whole name in the world.", "new_in_this_episode": "Names can be longer than one word.", "ends_with": "Lux hides the secret and keeps it to himself."},
+    {"n": 3, "title": "Stolen Plates Whisper", "hook": "In this world, a stolen plate still whispers to its owner.", "twist": "Twist: the plates in Nomen's hoodie whisper to Lux and point at Nomen's hiding place.", "new_in_this_episode": "Stolen plates can be tracked by sound.", "ends_with": "Lux finds the hiding place but Nomen escapes with two plates."},
+    {"n": 4, "title": "The Copy", "hook": "In this world, you cannot lie to your own nameplate.", "twist": "Twist: the plate Nomen wears glows 'LUX' when he tells his big lie - he is wearing a copy, not a real name.", "new_in_this_episode": "Fake plates exist and they flicker when their wearer lies.", "ends_with": "Lux punches the fake plate off Nomen's chest."},
+    {"n": 5, "title": "The Fountain Knows", "hook": "In this world, the plaza fountain shows your next name.", "twist": "Twist: the water shows 'LUXEN' above Lux, and it is a warning: Nomen's next stolen plate is a trap that drains power.", "new_in_this_episode": "The fountain can be read; traps can be spotted before they are touched.", "ends_with": "Lux kicks the trap plate away and wins the fight."},
+    {"n": 6, "title": "Powers Sleep", "hook": "In this world, powers fall asleep when their owner sleeps.", "twist": "Twist: Nomen has stolen so many plates that he cannot keep them all awake - when Lux knocks out one owner, ten stolen powers switch off at once.", "new_in_this_episode": "A knocked-out owner's power sleeps; Nomen's stolen powers are his weak spot.", "ends_with": "Lux knocks out a thief and wins easily; Nomen runs."},
+    {"n": 7, "title": "Every Shadow Is a Stolen Power", "hook": "In this world, every shadow is a power that ran away from its owner.", "twist": "Twist: Nomen's own shadow steps away from him and stands beside Lux during the fight.", "new_in_this_episode": "Shadows can change sides.", "ends_with": "With the shadow's help Lux lands the final kick; Nomen has lost his shadow."},
+    {"n": 8, "title": "The Plate Breaks When You Give Up", "hook": "In this world, a nameplate breaks when its owner gives up.", "twist": "Twist: Lux lets Nomen shatter his cracked plate on purpose - the jagged pieces cut every stolen plate out of Nomen's hoodie.", "new_in_this_episode": "A plate can be broken and used as a blade; Lux loses his own plate.", "ends_with": "Ten stolen plates fly free; Lux stands with no plate at all."},
+    {"n": 9, "title": "Names in the Clouds", "hook": "In this world, the clouds are made of lost names.", "twist": "Twist: Lux shouts his full name, LUXEN, into the sky and the missing letters 'EN' fall back onto his chest as a golden edge.", "new_in_this_episode": "Lux gets 'EN' back; the plate is whole for the first time.", "ends_with": "Nomen sees the whole plate and runs to his tower."},
+    {"n": 10, "title": "The Tower of Names", "hook": "In this world, Nomen's tower is built from stolen nameplates.", "twist": "Twist: the tower gate only opens for a whole name - and Lux is the only whole name in the world.", "new_in_this_episode": "The tower and its gate; Nomen's power source.", "ends_with": "Lux walks through the gate and knocks the guards down with one light hit."},
+    {"n": 11, "title": "The Strongest Holds the Most", "hook": "In this world, whoever holds the most plates is the strongest.", "twist": "Twist: Nomen holds a hundred plates, but Lux's four friends hold Lux - and one whole name beats a hundred broken ones.", "new_in_this_episode": "The big fight in the tower; friends fight beside Lux.", "ends_with": "Lux beats Nomen, who falls from the tower of plates."},
+    {"n": 12, "title": "LUXEN", "hook": "In this world, the sun is one giant nameplate.", "twist": "Twist: Lux says his full name and his light writes every stolen name back onto its owner, and the new rule is: every nameplate heals a little each time someone tells the truth.", "new_in_this_episode": "The end of the arc; Lux is LUXEN and the world is healed.", "ends_with": "The town cheers, Aurora hugs Lux, and the last line sets the new rule for a season 2."}
+  ]
+}
