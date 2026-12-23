@@ -1,0 +1,841 @@
+{
+ "title": "In this world, the oldest tree judges every fight",
+ "target_seconds": 120,
+ "quality": "standard",
+ "music": "lullaby",
+ "voice_name": "roger",
+ "hot_words": [
+  "tree",
+  "truth",
+  "Lux",
+  "Stone",
+  "blocked",
+  "punched",
+  "kicked",
+  "defeated",
+  "strongest",
+  "heart"
+ ],
+ "cast": {
+  "tara": {
+   "outfit": "tee",
+   "graphic": "none",
+   "shirt": [
+    120,
+    200,
+    120
+   ],
+   "pants": [
+    40,
+    80,
+    40
+   ],
+   "hair": [
+    200,
+    120,
+    60
+   ],
+   "style": "long",
+   "scale": 0.97,
+   "plate": {
+    "text": "TARA",
+    "color": [
+     180,
+     230,
+     180
+    ]
+   }
+  },
+  "golem": {
+   "outfit": "hoodie",
+   "graphic": "none",
+   "shirt": [
+    100,
+    90,
+    80
+   ],
+   "pants": [
+    60,
+    50,
+    40
+   ],
+   "hair": [
+    60,
+    50,
+    40
+   ],
+   "style": "short",
+   "scale": 1.1,
+   "plate": {
+    "text": "GOLEM",
+    "color": [
+     180,
+     170,
+     160
+    ]
+   }
+  },
+  "stone": {
+   "outfit": "hoodie",
+   "graphic": "none",
+   "shirt": [
+    60,
+    50,
+    40
+   ],
+   "pants": [
+    30,
+    25,
+    20
+   ],
+   "hair": [
+    20,
+    18,
+    15
+   ],
+   "style": "long",
+   "skin": [
+    190,
+    180,
+    170
+   ],
+   "shoes": [
+    15,
+    12,
+    10
+   ],
+   "scale": 1.14,
+   "plate": null
+  }
+ },
+ "shots": [
+  {
+   "say": "In this world, the oldest tree judges every fight.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "Under its branches, no lie can stand.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "Whoever fights there must speak only truth.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "But Lux carried a secret he could not say.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "say": "The tree's leaves whispered his name.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "Kids called him the boy under the branches.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "Tara and Golem tried to help him speak.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "tara",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "They practiced words all day and night.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "tara",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "But every time Lux tried, the tree shook.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "tara",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "Then one night, a dark stranger named Stone attacked the temple.",
+   "set": "temple",
+   "light": "night",
+   "camera": "wide",
+   "mood": "dark",
+   "flash": "red",
+   "shake": true,
+   "actors": [
+    {
+     "who": "stone",
+     "slot": "back",
+     "expr": "angry",
+     "gesture": "arms_out"
+    }
+   ]
+  },
+  {
+   "say": "He wanted to cut the tree and steal its power.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "tara",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "His axe moved like thunder through the wood.",
+   "set": "temple",
+   "light": "nightmare",
+   "camera": "two_shot",
+   "whip": true,
+   "actors": [
+    {
+     "who": "stone",
+     "slot": "left",
+     "expr": "angry",
+     "gesture": "push"
+    },
+    {
+     "who": "tara",
+     "slot": "right",
+     "expr": "shock"
+    }
+   ]
+  },
+  {
+   "say": "The temple bells rang and the ground shook.",
+   "set": "temple",
+   "light": "nightmare",
+   "camera": "two_shot",
+   "whip": true,
+   "actors": [
+    {
+     "who": "stone",
+     "slot": "left",
+     "expr": "angry",
+     "gesture": "push"
+    },
+    {
+     "who": "tara",
+     "slot": "right",
+     "expr": "shock"
+    }
+   ]
+  },
+  {
+   "say": "People ran as the branches began to fall.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Stone laughed and raised his axe again.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "He said the tree would be his by morning.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Tara tried to block him but failed.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Golem shouted and charged, but he was thrown back.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Stone stood in the middle of the temple ground.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "He owned the axe and every falling leaf.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Lux stood alone. Stone laughed and raised his fist.",
+   "set": "temple",
+   "light": "night",
+   "camera": "two_shot",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus",
+     "gesture": "guard"
+    },
+    {
+     "who": "stone",
+     "slot": "right",
+     "expr": "grin",
+     "gesture": "point",
+     "events": [
+      {
+       "at": "raised",
+       "gesture": "windup",
+       "expr": "angry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But when Stone punched, Lux blocked it with one hand.",
+   "set": "temple",
+   "light": "night",
+   "camera": "fight",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "fight_left",
+     "expr": "focus",
+     "gesture": "guard"
+    },
+    {
+     "who": "stone",
+     "slot": "fight_right",
+     "expr": "angry",
+     "gesture": "guard"
+    }
+   ],
+   "fight": {
+    "a": "lux",
+    "b": "stone",
+    "start": "punched",
+    "winner": "lux",
+    "finish": "knockback",
+    "beat": 0.55,
+    "winner_moves": [
+     "punch",
+     "punch",
+     "kick"
+    ],
+    "loser_moves": [
+     "block",
+     "dodge",
+     "punch"
+    ]
+   }
+  },
+  {
+   "say": "The whole temple went quiet for a moment.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Lux punched back, kicked, and knocked Stone across the ground.",
+   "set": "temple",
+   "light": "night",
+   "camera": "fight",
+   "flash": "white",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "fight_left",
+     "expr": "focus",
+     "gesture": "guard"
+    },
+    {
+     "who": "stone",
+     "slot": "fight_right",
+     "expr": "angry",
+     "gesture": "guard"
+    }
+   ],
+   "fight": {
+    "a": "lux",
+    "b": "stone",
+    "start": "punched",
+    "winner": "lux",
+    "finish": "fall",
+    "beat": 0.62,
+    "winner_moves": [
+     "punch",
+     "kick",
+     "punch"
+    ],
+    "loser_moves": [
+     "block",
+     "punch",
+     "dodge"
+    ]
+   }
+  },
+  {
+   "say": "Stone crashed through a pillar and did not get up.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Stone fell to the ground, defeated and still.",
+   "set": "temple",
+   "light": "night",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "stone",
+     "slot": "right",
+     "expr": "sleep",
+     "events": [
+      {
+       "at": 0.02,
+       "move": "fall"
+      }
+     ]
+    },
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "smug",
+     "gesture": "hands_hips"
+    }
+   ]
+  },
+  {
+   "say": "Lux smiled. His secret was not a lie. It was his truth.",
+   "set": "temple",
+   "light": "night",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smug",
+     "events": [
+      {
+       "at": "smiled",
+       "expr": "smile"
+      },
+      {
+       "at": "truth",
+       "gesture": "point_up"
+      }
+     ]
+    },
+    {
+     "who": "stone",
+     "slot": "far_right",
+     "expr": "sleep",
+     "events": [
+      {
+       "at": 0.02,
+       "move": "fall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Because in this world, the strongest fighters speak from the heart.",
+   "set": "temple",
+   "light": "day",
+   "camera": "wide",
+   "flash": "white",
+   "actors": [
+    {
+     "who": "tara",
+     "slot": "far_left",
+     "expr": "happy",
+     "gesture": "arms_up"
+    },
+    {
+     "who": "golem",
+     "slot": "left",
+     "expr": "happy",
+     "gesture": "arms_up"
+    },
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smug",
+     "gesture": "hands_hips"
+    },
+    {
+     "who": "stone",
+     "slot": "far_right",
+     "expr": "sleep",
+     "events": [
+      {
+       "at": 0.02,
+       "move": "fall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The tree's leaves turned gold and sang.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Tara hugged Lux and thanked him for his courage.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Golem lifted him up and shouted his name.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "From that day, Lux was the hero of the temple.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "And every leaf in the tree remembered his truth.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Lux walked home with a smile and a clear heart.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "The boy under the branches had become the voice.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "The oldest tree stood tall and proud.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Its roots held the ground for years to come.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Children played beneath its shade every day.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "And Lux returned each week to listen.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "The temple bells rang with joy every time.",
+   "set": "temple",
+   "light": "nightmare",
+   "camera": "two_shot",
+   "whip": true,
+   "actors": [
+    {
+     "who": "stone",
+     "slot": "left",
+     "expr": "angry",
+     "gesture": "push"
+    },
+    {
+     "who": "tara",
+     "slot": "right",
+     "expr": "shock"
+    }
+   ]
+  },
+  {
+   "say": "Tara and Golem joined him under the branches.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "The tree's roots held the ground for years to come.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Children played beneath its shade every day.",
+   "set": "temple",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  }
+ ],
+ "voice": "voice.wav"
+}
