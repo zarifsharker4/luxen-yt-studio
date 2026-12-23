@@ -1,0 +1,820 @@
+{
+ "title": "In this world, every door remembers who knocked last",
+ "target_seconds": 120,
+ "quality": "standard",
+ "music": "lullaby",
+ "voice_name": "roger",
+ "hot_words": [
+  "door",
+  "knocked",
+  "name",
+  "Lux",
+  "Vex",
+  "blocked",
+  "punched",
+  "kicked",
+  "defeated",
+  "strongest"
+ ],
+ "cast": {
+  "mira": {
+   "outfit": "tee",
+   "graphic": "none",
+   "shirt": [
+    245,
+    150,
+    185
+   ],
+   "pants": [
+    60,
+    60,
+    95
+   ],
+   "hair": [
+    235,
+    175,
+    60
+   ],
+   "style": "long",
+   "scale": 0.97,
+   "plate": {
+    "text": "MIRA",
+    "color": [
+     255,
+     170,
+     200
+    ]
+   }
+  },
+  "brak": {
+   "outfit": "tee",
+   "graphic": "none",
+   "shirt": [
+    80,
+    80,
+    100
+   ],
+   "pants": [
+    50,
+    50,
+    70
+   ],
+   "hair": [
+    40,
+    40,
+    50
+   ],
+   "style": "short",
+   "scale": 1.05,
+   "plate": {
+    "text": "BRAK",
+    "color": [
+     180,
+     180,
+     200
+    ]
+   }
+  },
+  "vex": {
+   "outfit": "hoodie",
+   "graphic": "none",
+   "shirt": [
+    30,
+    24,
+    40
+   ],
+   "pants": [
+    18,
+    16,
+    28
+   ],
+   "hair": [
+    10,
+    10,
+    14
+   ],
+   "style": "long",
+   "skin": [
+    205,
+    195,
+    215
+   ],
+   "shoes": [
+    16,
+    14,
+    22
+   ],
+   "scale": 1.14,
+   "plate": null
+  }
+ },
+ "shots": [
+  {
+   "say": "In this world, every door remembers who knocked last.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "When you knock, the door shows your face and your name.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "Strong doors open wide. Weak doors stay shut.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "But Lux had no door that knew his name.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "say": "Kids laughed and called him the doorless boy.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "A boy with no door cannot enter any house.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "say": "Every morning he walked past a hundred doors.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "mira",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "Each one stayed closed when he touched it.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "mira",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "His friends Mira and Brak had strong doors.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "mira",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "Their doors opened with a happy click.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "mira",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "Lux tried every trick he could think of.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "mira",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "He knocked soft, he knocked loud, he waited.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus"
+    },
+    {
+     "who": "mira",
+     "slot": "right",
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "Nothing happened. The doors stayed dark and cold.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Then one night, a dark stranger named Vex attacked the plaza.",
+   "set": "city",
+   "light": "night",
+   "camera": "wide",
+   "mood": "dark",
+   "flash": "red",
+   "shake": true,
+   "actors": [
+    {
+     "who": "vex",
+     "slot": "back",
+     "expr": "angry",
+     "gesture": "arms_out"
+    }
+   ]
+  },
+  {
+   "say": "He ripped the doors off every home in the block.",
+   "set": "city",
+   "light": "nightmare",
+   "camera": "two_shot",
+   "whip": true,
+   "actors": [
+    {
+     "who": "vex",
+     "slot": "left",
+     "expr": "angry",
+     "gesture": "push"
+    },
+    {
+     "who": "mira",
+     "slot": "right",
+     "expr": "shock",
+     "events": [
+      {
+       "at": "ripped",
+       "wear": {
+        "plate": null
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Their homes vanished and the people cried out.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Windows broke and the street went dark.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Vex laughed as the doors fell like leaves.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Nobody could stop him. He was too strong.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "His hands moved like hammers on wood.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "The town guards ran away in fear.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Even the strongest fighters fell to their knees.",
+   "set": "city",
+   "light": "day",
+   "camera": "wide",
+   "flash": "white",
+   "actors": [
+    {
+     "who": "mira",
+     "slot": "far_left",
+     "expr": "happy",
+     "gesture": "arms_up"
+    },
+    {
+     "who": "brak",
+     "slot": "left",
+     "expr": "happy",
+     "gesture": "arms_up"
+    },
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smug",
+     "gesture": "hands_hips"
+    },
+    {
+     "who": "vex",
+     "slot": "far_right",
+     "expr": "sleep",
+     "events": [
+      {
+       "at": 0.02,
+       "move": "fall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mira tried to block him but failed.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Brak shouted and charged, but he was thrown back.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Vex stood in the middle of the empty street.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "He owned the night and every broken door.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Lux stood alone. Vex laughed and raised his fist.",
+   "set": "city",
+   "light": "night",
+   "camera": "two_shot",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "focus",
+     "gesture": "guard"
+    },
+    {
+     "who": "vex",
+     "slot": "right",
+     "expr": "grin",
+     "gesture": "point",
+     "events": [
+      {
+       "at": "raised",
+       "gesture": "windup",
+       "expr": "angry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But when Vex punched, Lux blocked it with one hand.",
+   "set": "city",
+   "light": "day",
+   "camera": "wide",
+   "actors": [
+    {
+     "who": "vex",
+     "slot": "back",
+     "expr": "angry",
+     "gesture": "arms_out"
+    }
+   ]
+  },
+  {
+   "say": "The whole street went quiet for a moment.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Lux punched back, kicked, and knocked Vex across the plaza.",
+   "set": "city",
+   "light": "night",
+   "camera": "fight",
+   "flash": "white",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "fight_left",
+     "expr": "focus",
+     "gesture": "guard"
+    },
+    {
+     "who": "vex",
+     "slot": "fight_right",
+     "expr": "angry",
+     "gesture": "guard"
+    }
+   ],
+   "fight": {
+    "a": "lux",
+    "b": "vex",
+    "start": "punched",
+    "winner": "lux",
+    "finish": "fall",
+    "beat": 0.62,
+    "winner_moves": [
+     "punch",
+     "kick",
+     "punch"
+    ],
+    "loser_moves": [
+     "block",
+     "punch",
+     "dodge"
+    ]
+   }
+  },
+  {
+   "say": "Vex crashed through a wall and did not get up.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Vex fell to the ground, defeated and still.",
+   "set": "city",
+   "light": "night",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "vex",
+     "slot": "right",
+     "expr": "sleep",
+     "events": [
+      {
+       "at": 0.02,
+       "move": "fall"
+      }
+     ]
+    },
+    {
+     "who": "lux",
+     "slot": "left",
+     "expr": "smug",
+     "gesture": "hands_hips"
+    }
+   ]
+  },
+  {
+   "say": "Lux smiled. His door was not missing. It was inside him.",
+   "set": "city",
+   "light": "night",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smug",
+     "events": [
+      {
+       "at": "smiled",
+       "expr": "smile"
+      },
+      {
+       "at": "inside",
+       "gesture": "point_up"
+      }
+     ]
+    },
+    {
+     "who": "vex",
+     "slot": "far_right",
+     "expr": "sleep",
+     "events": [
+      {
+       "at": 0.02,
+       "move": "fall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Because in this world, the strongest fighters do not need a door.",
+   "set": "city",
+   "light": "day",
+   "camera": "wide",
+   "flash": "white",
+   "actors": [
+    {
+     "who": "mira",
+     "slot": "far_left",
+     "expr": "happy",
+     "gesture": "arms_up"
+    },
+    {
+     "who": "brak",
+     "slot": "left",
+     "expr": "happy",
+     "gesture": "arms_up"
+    },
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "smug",
+     "gesture": "hands_hips"
+    },
+    {
+     "who": "vex",
+     "slot": "far_right",
+     "expr": "sleep",
+     "events": [
+      {
+       "at": 0.02,
+       "move": "fall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The town cheered and the doors slowly came back.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Mira hugged Lux and thanked him for his courage.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Brak lifted him up and shouted his name.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "From that day, Lux was the hero of the block.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "And every door in town remembered his name.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "Lux walked home with a smile and a new door.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  },
+  {
+   "say": "The doorless boy had become the door king.",
+   "set": "city",
+   "light": "day",
+   "camera": "medium",
+   "actors": [
+    {
+     "who": "lux",
+     "slot": "center",
+     "expr": "focus"
+    }
+   ]
+  }
+ ],
+ "voice": "voice.wav"
+}
