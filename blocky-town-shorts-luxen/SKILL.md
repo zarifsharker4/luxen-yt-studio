@@ -11,10 +11,10 @@ This skill is a guide, not a generator. Same engine and flow as blocky-town-shor
 Lux is always the hero. See reference/lux-character.md. Full name Luxen; everyone calls him Lux. Look is LOCKED: Roblox blocky boy, messy black hair with fringe, dark brown eyes, calm half-smile, BLACK hoodie with hood up under an OPEN black jacket with RED zips, black t-shirt, black cargo pants, black sneakers with white soles. Never blue hoodie, never a different outfit, in every shot of every video. Voices: lux = Kokoro am_liam, speed 1.24 (or edge en-US-AndrewNeural fallback). Full-name on/off setting say_full_name. Always the hero and always wins the twist.
 
 ## Rules that never change
+- Nothing is fixed except Lux's look and that Lux is the hero. Characters, places, animations, and move sets are built fresh from each story.
 - Lux (Luxen) is the hero. Engine adds lux automatically when hero is "lux".
 - A twist is mandatory. Lux wins in the twist.
 - Real background in every shot. No empty or flat sets. A shot with a blank sky or an empty background is a bug and must be fixed before render.
-- Nameplates on chests only.
 - Voice stays clear. Run voice check before render.
 - Voice is the most important part. Default narrator Kokoro am_michael speed 1.18 (fallback edge roger +18%).
 - Every character gets a DIFFERENT voice. Male characters get male voices, female characters get female voices, no two characters share the same voice. Write a voice cast list in each story file and check it in voice_check.py.
