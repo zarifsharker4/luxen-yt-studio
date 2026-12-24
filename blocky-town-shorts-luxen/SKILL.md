@@ -43,3 +43,9 @@ Same as blocky-town-shorts.
 
 ## Report
 Hook, Twist, script, files, voice check result, fights, voice cast. Short sentences.
+
+## Roblox voice style (mandatory for every video)
+- Use Kokoro for every video. Apply the Roblox voice style to every character: pitch up by +5 semitones and speed 1.06x.
+- Keep each character's own base voice. Male stays male, female stays female. Voices stay distinct.
+- The style lives in one config dict in scripts/voicegen_kokoro.py: VOICE_STYLE = {'pitch_semitones': 5, 'speed': 1.06}.
+- Captions and word timings come from the new audio. Run voice_check.py before render.

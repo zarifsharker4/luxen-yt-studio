@@ -37,3 +37,9 @@ It also checks the voice cast: distinct voices per character.
 - LUX / LUXEN are spoken as "Lux" / "Luxen" (never spelled out). *asterisks* are stripped.
 - Never slow the voice down (keep speed at 1.12 or higher).
 - Always deliver story/voice_only.wav (assemble.py copies voice.wav).
+
+## Roblox voice style (mandatory)
+Every video uses the Roblox voice style: Kokoro voice, pitch up +5 semitones, speed 1.06x.
+Male voices stay male, female voices stay female, and every character keeps a distinct voice.
+The values are stored in one config dict in scripts/voicegen_kokoro.py:
+VOICE_STYLE = {'pitch_semitones': 5, 'speed': 1.06}
